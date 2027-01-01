@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="آزمایشگاه مهندسی؛ معرفی پروژه‌های الکترونیک، رباتیک و برنامه‌نویسی.">
+  <title>آزمایشگاه مهندسی | پروژه‌ها و ایده‌ها</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a30;--panel2:#17223d;--text:#edf2ff;--muted:#a8b4d0;--accent:#65e0c2;--line:#263451}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 15% 0%,#1a3150 0,transparent 32%),var(--bg);color:var(--text);line-height:1.9}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#0b1020dd;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{font-weight:800;font-size:1.05rem}.brand span{color:var(--accent)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--accent)}
+    .hero{padding:92px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+    .tag{display:inline-block;border:1px solid #347568;color:var(--accent);border-radius:30px;padding:3px 13px;font-size:.82rem}
+    h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.35;margin:18px 0}
+    h1 em{font-style:normal;color:var(--accent)}.lead{color:var(--muted);max-width:620px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+    .btn{padding:10px 19px;border-radius:10px;background:var(--accent);color:#07131b;font-weight:bold}
+    .btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .visual{min-height:300px;border:1px solid #2c4560;border-radius:24px;background:linear-gradient(145deg,#172b48,#10172a);display:grid;place-items:center;position:relative;overflow:hidden}
+    .orbit{width:205px;height:205px;border:1px solid #4c8c8b;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 55px #65e0c222}
+    .chip{width:112px;height:112px;border-radius:22px;background:#203d55;border:2px solid var(--accent);display:grid;place-items:center;font-size:2.5rem}
+    .node{position:absolute;background:#203d55;border:1px solid #477d82;padding:7px 12px;border-radius:9px;color:var(--accent);font-size:.8rem}
+    .n1{top:35px;right:25px}.n2{bottom:35px;left:22px}.n3{bottom:45px;right:25px}
+    section{padding:55px 0}.section-head{margin-bottom:25px}.section-head h2{font-size:1.8rem;margin:0}.section-head p{color:var(--muted);margin:5px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:22px;transition:.2s}
+    .card:hover{transform:translateY(-4px);border-color:#4b8b83}.icon{font-size:1.7rem}
+    .card h3{margin:8px 0}.card p{color:var(--muted);margin:0}
+    .chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.chips span{font-size:.75rem;color:#b8d8d4;background:#1a343d;padding:3px 9px;border-radius:20px}
+    .about{background:linear-gradient(120deg,#121d34,#10172a);border:1px solid var(--line);border-radius:20px;padding:28px}
+    .about p{color:var(--muted);margin-bottom:0}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:60px}.visual{min-height:250px}.grid{grid-template-columns:1fr}.links{gap:12px;font-size:.8rem}.links a:nth-child(3){display:none}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <div class="brand">ENGINEERING<span> LAB</span></div>
+    <div class="links"><a href="#projects">پروژه‌ها</a><a href="#about">درباره</a><a href="#contact">ارتباط</a></div>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="tag">الکترونیک · رباتیک · برنامه‌نویسی</span>
+      <h1>ایده‌ها را به<br><em>پروژه‌های واقعی</em> تبدیل کن.</h1>
+      <p class="lead">اینجا مجموعه‌ای از پروژه‌ها، آزمایش‌ها و مسیر یادگیری در دنیای مهندسی و فناوری قرار می‌گیرد؛ از مدارهای الکترونیکی تا ربات‌های هوشمند و نرم‌افزار.</p>
+      <div class="actions"><a class="btn" href="#projects">مشاهده پروژه‌ها</a><a class="btn alt" href="#about">درباره این سایت</a></div>
+    </div>
+    <div class="visual" aria-label="تصویر گرافیکی مدار الکترونیکی">
+      <span class="node n1">ROBOTICS</span><span class="node n2">PYTHON</span><span class="node n3">ELECTRONICS</span>
+      <div class="orbit"><div class="chip">⌘</div></div>
+    </div>
+  </div>
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><h2>پروژه‌ها</h2><p>چند زمینه برای ساخت، آزمایش و توسعه</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">📦</div><h3>انبار هوشمند</h3><p>طراحی سامانه‌ای برای مدیریت قطعات الکترونیکی، شمارش موجودی و کنترل مکانیزم تحویل قطعه.</p><div class="chips"><span>ESP</span><span>Python</span><span>Database</span></div></article>
+        <article class="card"><div class="icon">🤖</div><h3>رباتیک و کنترل</h3><p>آزمایش کنترل موتور، خواندن حسگرها و ساخت سامانه‌های رباتیکی با میکروکنترلرها.</p><div class="chips"><span>Microcontroller</span><span>Sensors</span><span>Control</span></div></article>
+        <article class="card"><div class="icon">⚡</div><h3>مدارهای الکترونیکی</h3><p>یادگیری و پیاده‌سازی مدارهای پایه، اندازه‌گیری با مولتی‌متر و بررسی رفتار قطعات.</p><div class="chips"><span>Diode</span><span>Resistor</span><span>Testing</span></div></article>
+        <article class="card"><div class="icon">💻</div><h3>نرم‌افزار و پایتون</h3><p>ساخت ابزارهای کاربردی، رابط گرافیکی و برنامه‌های مدیریت اطلاعات با Python.</p><div class="chips"><span>Python</span><span>SQLite</span><span>GUI</span></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap about"><div class="section-head"><h2>درباره این فضا</h2></div><p>این وب‌سایت یک دفترچه آنلاین برای معرفی پروژه‌های مهندسی و ثبت پیشرفت آن‌هاست. می‌توان در ادامه برای هر پروژه صفحه جداگانه، تصاویر، توضیحات فنی و گزارش مراحل ساخت اضافه کرد.</p></div>
+  </section>
+  <section id="contact">
+    <div class="wrap"><div class="section-head"><h2>ارتباط</h2><p>راه‌های ارتباطی بعداً اینجا اضافه می‌شوند.</p></div></div>
+  </section>
+</main>
+<footer><div class="wrap">© 2027 Engineering Lab — ساخته‌شده برای نمایش پروژه‌ها و ایده‌ها.</div></footer>
+</body>
+</html>
